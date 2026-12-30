@@ -12,5 +12,6 @@
 3 region mana yang perlu di evaluasi / profit paling rendah 
 4 sub category  unggulan tiap kota 
 5 category mana yang paling  sering discount 
+
 **Data Cleaning**
 Duplicat 9.9994 -> 9.977 
